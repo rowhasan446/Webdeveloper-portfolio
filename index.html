@@ -1,20 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles/portfolio.css">
 </head>
-<body>
-    <header>
+
+<body class="open-sans-normal">
+    <header class="header secondary-bg">
+        <nav>
+            <h3 class="nav-title">Row<span class="text-primary">N</span>ak</h3>
+            <ul>
+                <li><a class="dark-2" href="">Portfolio</a></li>
+                <li><a class="dark-2" href="">Blog</a></li>
+                <li><a href=""><button class="btn-primary">Hire Me</button></a></li>
+            </ul>
+        </nav>
+        <div class="banner">
+            <div class="banner-content">
+                <h4 class="banner-greetings dark-2">Hi, I am</h4>
+                <h1 class="banner-title">Rownak Hasan</h1>
+                <p class="banner-description">
+                    Shot what able cold new see hold.Friendly as an betrayed formerly he. Morning because as to society
+                    behaved moments.
+                </p>
+                <button class="btn-primary">Download CV</button>
+                <button class="btn-primary">Contact</button>
+
+
+            </div>
+            <img class="banner-profile-picture" src="images/website.png" alt="">
+        </div>
 
     </header>
     <main>
+        <section class="about secondary-bg">
+            <h3 class="section-title">About Me</h3>
+            <p class="section-description">I, m a designer & developer with a passion for web design. I enjoy developing
+                simple, clean and slick websites that provide real value to the end user. Thousands of clients have
+                procured exceptional resulfs while working with me. Delivering work within time and budget which meets
+                clients requirements in our mata.</p>
+            <div class="about-items">
+                <div class="about-item">
+                    <p class="item-title">Name</p>
+                    <p class="item-description">Rownak Hasan</p>
+                </div>
+                <div class="about-item">
+                    <p class="item-title">Email</p>
+                    <p class="item-description">rowhasan446@gmail.com</p>
+                </div>
+                <div class="about-item">
+                    <p class="item-title">Date of Birth</p>
+                    <p class="item-description">03, October,2002</p>
+                </div>
+                <div class="about-item">
+                    <p class="item-title">From</p>
+                    <p class="item-description">Dhaka, Bangladesh</p>
+                </div>
+            </div>
+        </section>
+        <section class="skills">
+            <h3 class="section-title text-center">What I Do</h3>
+            <p class="section-description text-center">I have more than 10 years experience building software for
+                clients all over the world. Below is a quick overview of my main technical skill sets and technologies i
+                use. Want to find out more about my experience? Check out my online resume and project portfolio.</p>
+            <div class="skills-container">
+                <div class="skill">
+                    <img src="images/icons/js.png" alt="">
+                    <h4 class="skill-title">Vanilla Javascript</h4>
+                    <p class="skill-description">List skill/technologies here. You can change the icon above to any of
+                        the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.</p>
+                </div>
+                <div class="skill">
+                    <img src="images/icons/react.png" alt="">
+                    <h4 class="skill-title">React</h4>
+                    <p class="skill-description">List skill/technologies here. You can change the icon above to any of
+                        the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.</p>
+                </div>
+                <div class="skill">
+                    <img src="images/icons/nodejs.png" alt="">
+                    <h4 class="skill-title">Node.js</h4>
+                    <p class="skill-description">List skill/technologies here. You can change the icon above to any of
+                        the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.</p>
+                </div>
+                <div class="skill">
+                    <img src="images/icons/mongo.png" alt="">
+                    <h4 class="skill-title">MongoDB</h4>
+                    <p class="skill-description">List skill/technologies here. You can change the icon above to any of
+                        the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.</p>
+                </div>
+            </div>
+        </section>
+        <sectiom class="reusme">
+            <h3 class="section-title text-center">A summary of my Resume</h3>
+            <div class="resume-comtainer">
+                <div class="resume-column">
+                    <h3 class="resume-column-title">My Education</h3>
+                    <div class="experience">
+                        <h4 class="experience-title">BSc In Computer Engineering</h4>
+                        <h5 class="experience-sub-title">North South University</h5>
+                        <div class="experience-description">I have successfully earned my undergraduate degree with a
+                            decent CGPA from one of the renowned universities in Bangladesh.</div>
+                    </div>
+                    <hr>
+                    <div class="experience">
+                        <h4 class="experience-title">Higher Secondary Certification</h4>
+                        <h5 class="experience-sub-title">Khilgaon GOVT. College</h5>
+                        <div class="experience-description">I have successfully earned my HSC with a decent CGPA from
+                            one of the renowned colleges in Bangladesh.</div>
+                    </div>
+                    <hr>
+                    <div class="experience">
+                        <h4 class="experience-title">Secondary School Certification</h4>
+                        <h5 class="experience-sub-title">Khilgaon GOVT> High School</h5>
+                        <div class="experience-description">I have successfully earned my SSC with a decent CGPA from
+                            one of the renowned schools in Bangladesh.</div>
+                    </div>
+                </div>
+                <div class="resume-column">
+                    <h3 class="resume-column-title">My Experiences</h3>
+                    <div class="experience">
+                        <h4 class="experience-title">Jr. Font End Developer</h4>
+                        <h5 class="experience-sub-title">XYZ Inc</h5>
+                        <div class="experience-description">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="experience">
+                        <h4 class="experience-title">Campus Ambassador</h4>
+                        <h5 class="experience-sub-title">Global Pathway</h5>
+                        <div class="experience-description">I have done a successful ambassadorsip with a education
+                            consultancy compnay named global pathway for 4 months</div>
+                    </div>
+                    <hr>
+                    <div class="experience">
+                        <h4 class="experience-title">Front End Developer</h4>
+                        <h5 class="experience-sub-title">ABC Inc</h5>
+                        <div class="experience-description">I have earned a great experience by working with ABC Inc for
+                            1 year intenship period</div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center resume-download-cv">
+                <button class="btn-primary">Download CV</button>
+
+            </div>
+
+        </sectiom>
 
     </main>
     <footer>
-        
+        <div class="footer-column">
+            <h3 class="section-title">Lets Connect</h3>
+            <p class="section-description">Please fill out the form on this section to contact with me or call between
+                9:00 A.M and 8.00 P.M ET, Monday through Friday.</p>
+            <div class="social-links">
+                <a href=""><img src="images/icons/facebook.png" alt=""></a>
+                <a href=""><img src="images/icons/twitter.png" alt=""></a>
+                <a href=""><img src="images/icons/insta.png" alt=""></a>
+
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3 class="section-title">Let's Message Me</h3>
+            <form class="contact">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" name="" placeholder="Your Email" required>
+                <textarea name="" id="" placeholder="Your Message" cols="30" rows="10"></textarea>
+                <input class="btn-primary" type="submit" value="submit">
+            </form>
+        </div>
+
     </footer>
 
 </body>
+
 </html>
