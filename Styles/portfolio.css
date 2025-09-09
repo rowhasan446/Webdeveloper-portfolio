@@ -177,4 +177,55 @@ footer{
     width: 100%;
 
 }
+/* responsive media query */
 
+.hide{
+    display: none;
+
+}
+@media screen and (max-width: 576px){
+    .skills-container{
+            flex-direction: column;
+    }
+    .resume-comtainer{
+        flex-direction: column;
+    }
+    footer{
+        flex-direction: column;
+        padding: 20px;
+       
+    }
+    .footer-column{
+        width: 100%;
+    }
+    .contact input[type="text"], .contact input[type="email"] ,textarea{
+        width: calc(100% - 50px);
+    }
+    .about{
+        padding: 20px;
+    }
+    .about-items, .banner{
+        flex-direction: column;
+      
+    }
+
+    .banner{
+        margin: 20px;
+    }
+    .banner-profile-picture{
+        width: 100%;
+    }
+    .header{
+        background-image: none;
+    }
+    nav, nav > ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .btn-primary{
+        margin-bottom: 20px;
+    }
+    .banner-content{
+        width: 100%;
+    }
+}
